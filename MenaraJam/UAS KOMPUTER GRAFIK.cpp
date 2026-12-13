@@ -485,10 +485,10 @@ int main() {
         { glm::vec3(-8.0f, -3.5f, -0.4f), glm::vec2(0.0f, 2.0f), glm::vec3(0.0f, 1.0f, 0.0f) },
     };
     std::vector<Vertex> plaqueVertices = {
-        { glm::vec3(1.7f, -2.7f, -0.38f), glm::vec2(0.0f, 0.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
-        { glm::vec3(4.9f, -2.7f, -0.38f), glm::vec2(1.0f, 0.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
-        { glm::vec3(4.9f, -1.1f, -0.38f), glm::vec2(1.0f, 1.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
-        { glm::vec3(1.7f, -1.1f, -0.38f), glm::vec2(0.0f, 1.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
+        { glm::vec3(1.8f, -3.0f, -0.38f), glm::vec2(0.0f, 0.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
+        { glm::vec3(5.5f, -3.0f, -0.38f), glm::vec2(1.0f, 0.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
+        { glm::vec3(5.5f, -1.15f, -0.38f), glm::vec2(1.0f, 1.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
+        { glm::vec3(1.8f, -1.15f, -0.38f), glm::vec2(0.0f, 1.0f), glm::vec3(0.0f, 0.0f, 1.0f) },
     };
     Mesh wallMesh(wallVertices, quadIndices);
     Mesh floorMesh(floorVertices, quadIndices);
